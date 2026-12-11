@@ -1,6 +1,9 @@
 # CHANGELOG
 ## This file lists all the updates we've made in our CS Project
 
+# v1.3.0 (12/11/26) (Minor)
+- Finalized the CS Project Proposal for Q2
+
 # v1.2.0 (11/24/26) (Minor)
 - Revised the CS Project Proposal
 
